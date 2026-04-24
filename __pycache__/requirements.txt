@@ -1,0 +1,7 @@
+streamlit
+torch
+torch_geometric
+networkx
+matplotlib
+scipy
+numpy
